@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "When2block",
+  "version": "0.4.0",
+  "description": "See time ranges and availability counts on the When2meet grids.",
+  "permissions": ["identity"],
+  "host_permissions": ["https://www.googleapis.com/*"],
+  "oauth2": {
+    "client_id": "372826849838-rjhcu5coud94aagvmjl60ku6euluq7qi.apps.googleusercontent.com",
+    "scopes": ["https://www.googleapis.com/auth/calendar.freebusy"]
+  },
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.when2meet.com/*", "https://when2meet.com/*"],
+      "js": ["group-counts.js", "calendar-fill.js"],
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://www.when2meet.com/*", "https://when2meet.com/*"],
+      "js": ["content.js", "calendar-controls.js"],
+      "css": ["content.css", "calendar-panel.css"]
+    }
+  ]
+}

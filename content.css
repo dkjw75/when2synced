@@ -1,0 +1,63 @@
+.w2m-feedback-card,
+.w2m-feedback-slot,
+.w2m-feedback-lift {
+  position: fixed;
+  box-sizing: border-box;
+  pointer-events: none;
+}
+
+.w2m-feedback-card[hidden],
+.w2m-feedback-slot[hidden],
+.w2m-feedback-lift[hidden] {
+  display: none;
+}
+
+.w2m-feedback-card {
+  z-index: 10002;
+  max-width: calc(100vw - 16px);
+  max-height: calc(100vh - 16px);
+  overflow: hidden;
+  padding: 9px 12px;
+  border: 1px solid #b3c9ab;
+  border-radius: 10px;
+  background: #fff;
+  color: #17371c;
+  box-shadow: 0 8px 28px #173a2426;
+  font: 14px/1.5 Arial, sans-serif;
+}
+
+.w2m-feedback-heading {
+  margin-bottom: 4px;
+  color: #5b7352;
+  font-size: 11px;
+  letter-spacing: .65px;
+  text-transform: uppercase;
+}
+
+.w2m-feedback-line {
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  font-variant-numeric: tabular-nums;
+}
+
+.w2m-feedback-lift {
+  z-index: 10000;
+  border: 1px solid #216e00;
+  border-radius: 2px;
+  box-shadow: 0 4px 12px #15470050, 0 0 0 1px #fffb;
+  transform: scale(1.08, 1.015);
+}
+
+.w2m-feedback-slot {
+  z-index: 10001;
+  border: 1px solid #216e00;
+  border-radius: 2px;
+  background: #7bc94d;
+  box-shadow: 0 2px 5px #15470059;
+  transform: scale(1.05, 1.08);
+}
+
+[id^="YouTime"][data-row][data-col][data-time] {
+  cursor: default;
+}

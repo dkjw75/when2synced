@@ -1,0 +1,343 @@
+.w2m-calendar-setup {
+  margin-top: 12px;
+  padding-bottom: 6px;
+  text-align: left;
+}
+
+.w2m-calendar-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 22px;
+}
+
+#ChooseTimeZone.w2m-calendar-timezone {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 5px;
+  height: auto !important;
+  padding-top: 0 !important;
+}
+
+.w2m-calendar-timezone > br {
+  display: none;
+}
+
+.w2m-calendar-time-field {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.w2m-calendar-form,
+.w2m-calendar-form * {
+  box-sizing: border-box;
+}
+
+.w2m-calendar-form {
+  display: flex;
+  width: max-content;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 16px;
+  max-width: 100%;
+  margin: 0;
+  padding: 10px 14px 12px;
+  border: 1px solid #dce4da;
+  border-radius: 12px;
+  background: #fbfdf9;
+  box-shadow: 0 2px 8px #172e1406;
+  font-family: Arial, sans-serif;
+}
+
+.w2m-calendar-form fieldset {
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+
+.w2m-calendar-form legend {
+  padding: 0;
+  margin: 0 0 7px;
+  color: #344b2c;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.w2m-calendar-provider {
+  position: relative;
+  display: inline-flex;
+  cursor: pointer;
+}
+
+.w2m-calendar-provider input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+}
+
+.w2m-calendar-provider-face {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 39px;
+  padding: 7px 10px;
+  border: 1px solid #389313;
+  border-radius: 8px;
+  background: #eff8e9;
+  color: #263720;
+  box-shadow: 0 0 0 1px #389313;
+  font-size: 12px;
+  pointer-events: none;
+  transition: transform .16s, box-shadow .16s, border-color .16s;
+}
+
+.w2m-calendar-provider:hover .w2m-calendar-provider-face {
+  transform: translateY(-3px) scale(1.025);
+  border-color: #86ac72;
+  box-shadow: 0 5px 12px #1a401a15;
+}
+
+.w2m-calendar-provider:active .w2m-calendar-provider-face {
+  transform: scale(.97);
+}
+
+.w2m-calendar-provider input:focus-visible + .w2m-calendar-provider-face,
+.w2m-calendar-sync:focus-visible {
+  outline: 2px solid #2366c8;
+  outline-offset: 3px;
+}
+
+.w2m-calendar-provider input:disabled + .w2m-calendar-provider-face {
+  opacity: .65;
+}
+
+.w2m-calendar-logo {
+  width: 23px;
+  height: 23px;
+  flex: none;
+}
+
+.w2m-calendar-hours {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.w2m-calendar-hours legend span {
+  color: #788570;
+  font-weight: normal;
+}
+
+.w2m-calendar-hours label,
+.w2m-calendar-time-input {
+  color: #4d5e44;
+  font-size: 12px;
+}
+
+.w2m-calendar-time-input {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  height: 39px;
+  padding: 0 5px;
+  border: 1px solid #cfd8cb;
+  border-radius: 7px;
+  background: #fff;
+}
+
+.w2m-calendar-time-input input {
+  width: 26px;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  outline: none;
+  background: transparent;
+  color: #16280f;
+  text-align: center;
+  font: 14px Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.w2m-calendar-time-input:focus-within {
+  outline: 2px solid #389313;
+  outline-offset: 1px;
+}
+
+.w2m-calendar-time-input > span {
+  font-size: 15px;
+  pointer-events: none;
+}
+
+.w2m-calendar-time-input input::placeholder {
+  color: #8a9584;
+  opacity: 1;
+}
+
+.w2m-calendar-time-separator {
+  color: #93a08b;
+}
+
+.w2m-calendar-sync {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 40px;
+  padding: 9px 15px;
+  border: 1px solid #277c09;
+  border-radius: 8px;
+  background: #339900;
+  color: #fff;
+  box-shadow: 0 2px 5px #23571015;
+  font: bold 13px Arial, sans-serif;
+  cursor: pointer;
+  transition: transform .16s, box-shadow .16s, background .16s;
+}
+
+.w2m-calendar-sync:hover:not(:disabled) {
+  transform: translateY(-3px) scale(1.025);
+  background: #2d8800;
+  box-shadow: 0 6px 15px #2357102b;
+}
+
+.w2m-calendar-sync:active:not(:disabled) {
+  transform: scale(.96);
+  box-shadow: none;
+}
+
+.w2m-calendar-sync:disabled {
+  opacity: .75;
+  cursor: wait;
+}
+
+.w2m-calendar-sync svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.w2m-calendar-form[aria-busy="true"] .w2m-calendar-sync svg {
+  animation: w2m-calendar-spin 1s linear infinite;
+}
+
+@keyframes w2m-calendar-spin {
+  to { transform: rotate(360deg); }
+}
+
+.w2m-calendar-messages {
+  font-family: Arial, sans-serif;
+}
+
+.w2m-calendar-help {
+  margin: 8px 0 0;
+  color: #6f7c66;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.w2m-calendar-error {
+  margin: 9px 0 0;
+  color: #a12920;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.w2m-calendar-results {
+  position: relative;
+  flex: 1 1 0;
+  align-self: stretch;
+  min-width: 0;
+}
+
+.w2m-calendar-status {
+  position: absolute;
+  inset: auto auto 0 0;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: 100%;
+  padding: 10px 13px;
+  border: 1px solid #cce4bf;
+  border-radius: 8px;
+  background: #edf7e6;
+  color: #315b1c;
+  font: 13px/18px Arial, sans-serif;
+}
+
+.w2m-calendar-ranges {
+  display: grid;
+  grid-template-rows: repeat(5, 18px);
+  grid-auto-flow: column;
+  grid-auto-columns: max-content;
+  column-gap: 20px;
+  height: 108px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+}
+
+.w2m-calendar-messages [hidden],
+.w2m-calendar-status[hidden] {
+  display: none;
+}
+
+@media (max-width: 1240px) {
+  .w2m-calendar-results {
+    flex-basis: 100%;
+  }
+
+  .w2m-calendar-results:has(.w2m-calendar-status[hidden]) {
+    display: none;
+  }
+
+  .w2m-calendar-status {
+    position: static;
+  }
+
+  .w2m-calendar-ranges {
+    grid-template-rows: 18px;
+    height: 36px;
+  }
+}
+
+@media (max-width: 760px) {
+  .w2m-calendar-form {
+    gap: 10px;
+    width: 100%;
+  }
+
+  .w2m-calendar-provider-face,
+  .w2m-calendar-sync {
+    min-height: 44px;
+  }
+
+  .w2m-calendar-time-input {
+    height: 44px;
+  }
+
+  .w2m-calendar-help {
+    font-size: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .w2m-calendar-provider-face,
+  .w2m-calendar-sync {
+    transition: none;
+  }
+
+  .w2m-calendar-form[aria-busy="true"] .w2m-calendar-sync svg {
+    animation: none;
+  }
+}
