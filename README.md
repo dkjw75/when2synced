@@ -1,6 +1,6 @@
-# When2block
+# when2synced
 
-When2block is a Chrome extension for [When2meet](https://www.when2meet.com/). It previews time ranges as you hover or drag, shows availability counts on the group grid, and fills your personal grid using busy times from your primary Google Calendar.
+when2synced is a Chrome extension for [When2meet](https://www.when2meet.com/). It previews time ranges as you hover or drag, shows availability counts on the group grid, and fills your personal grid using busy times from your primary Google Calendar.
 
 ## Install locally
 

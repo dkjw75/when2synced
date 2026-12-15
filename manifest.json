@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "When2block",
+  "name": "when2synced",
   "version": "0.4.0",
   "description": "See time ranges and availability counts on the When2meet grids.",
   "permissions": ["identity"],
